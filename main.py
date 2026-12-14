@@ -9,21 +9,20 @@ and the written bytes are verified afterwards.
 import os
 
 LINE = (
-    "My AI notetaker crashed our anniversary dinner, caught "
-    "'pass the salt' and 1 sigh, then emailed action items: "
-    "buy salt; communicate better."
+    "My AI summarized our 2-hour fight as '2 action items: "
+    "hydrate, apologize first'—it met my wife once and "
+    "already chose sides."
 )
 
 # The beats the joke is built on; if an edit drops one, fail loudly
 # instead of silently shipping a weaker line.
 BEATS = (
-    "AI notetaker",
-    "anniversary dinner",
-    "pass the salt",
-    "1 sigh",
-    "action items",
-    "buy salt",
-    "communicate better",
+    "2-hour fight",
+    "2 action items",
+    "hydrate",
+    "apologize first",
+    "met my wife once",
+    "chose sides",
 )
 
 
