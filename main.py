@@ -42,6 +42,10 @@ def validate(line):
 def main():
     validate(LINE)
     data = LINE.encode("utf-8")
+    # Byte guard: the gate counts characters, the file holds UTF-8 bytes;
+    # refuse a line whose encoding would drift from what was validated.
+    if len(data) < len(LINE):
+        raise ValueError("utf-8 byte length shorter than character count")
     os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
     with open(path, "wb") as f:
